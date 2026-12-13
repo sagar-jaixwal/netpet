@@ -1,4 +1,7 @@
 import { Hero } from "@/components/marketing/hero";
+import { PartnershipPopup } from "@/components/marketing/partnership-popup";
+import { PartnershipSection } from "@/components/marketing/partnership-section";
+import { ProcessTimeline } from "@/components/marketing/process-timeline";
 import { Services } from "@/components/marketing/services";
 import { getPublishedContent } from "@/services/content";
 
@@ -30,6 +33,9 @@ export default async function HomePage() {
         secondaryCta={hero.secondaryCta}
       />
       <Services items={services.items} />
+      <PartnershipSection />
+      <ProcessTimeline />
+      <PartnershipPopup />
     </>
   );
 }

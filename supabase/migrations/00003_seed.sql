@@ -35,11 +35,11 @@ values
     'home-hero',
     'Home Hero',
     '{
-      "eyebrow": "Finance partner network",
-      "headline": "Connect customers with the right finance partners",
-      "subheadline": "NETPET helps brokers and lenders convert qualified leads with a trusted partner network.",
-      "primaryCta": "Become a partner",
-      "secondaryCta": "Contact us"
+      "eyebrow": "Global Business & Technology Solutions",
+      "headline": "Connecting Businesses. Creating Opportunities.",
+      "subheadline": "NETPET combines innovative technology solutions, strategic business partnerships, and customer acquisition services to help businesses grow in a connected world.",
+      "primaryCta": "Explore Our Services",
+      "secondaryCta": "Partner With Us"
     }'::jsonb,
     'published',
     now()
@@ -49,9 +49,9 @@ values
     'Home Services',
     '{
       "items": [
-        {"title": "Lead orchestration", "description": "Capture, qualify, and route customer demand to the right partner."},
-        {"title": "Partner network", "description": "Onboard brokers and lenders with clear compliance-ready workflows."},
-        {"title": "Dedicated support", "description": "Work with our team to keep every enquiry moving from first contact to close."}
+        {"title": "Lead orchestration", "description": "Capture, qualify, and route customer demand to the right partner with clear accountability."},
+        {"title": "Partner network", "description": "Onboard brokers, lenders, and business partners with structured, compliance-ready workflows."},
+        {"title": "Dedicated support", "description": "Work with our team to keep every enquiry moving from first contact through to resolution."}
       ]
     }'::jsonb,
     'published',

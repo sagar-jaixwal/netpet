@@ -3,36 +3,63 @@ import type { Metadata } from "next";
 import { FinancePartnerForm } from "@/components/forms/finance-partner-form";
 
 export const metadata: Metadata = {
-  title: "Finance partners",
+  title: "Partners",
   description:
-    "Apply to join the NETPET finance partner network as a broker, lender, or aggregator.",
+    "Apply to join NETPET Business Networking & Referral Partnerships as a broker, lender, aggregator, or strategic partner.",
 };
+
+const benefits = [
+  "Structured partner intake with spam protection",
+  "Clear review and onboarding workflow",
+  "Designed for multi-country expansion",
+  "Aligned for lead routing and referral collaboration",
+];
 
 export default function FinancePartnersPage() {
   return (
-    <section className="bg-[var(--brand-wash)] pt-28 pb-20">
-      <div className="mx-auto grid w-full max-w-6xl gap-12 px-6 lg:grid-cols-[0.85fr_1.15fr]">
-        <div>
-          <p className="text-sm uppercase tracking-[0.16em] text-[var(--brand-accent)]">
-            Partners
+    <div className="bg-[var(--brand-wash)]">
+      <section className="border-b border-[var(--brand-line)] bg-[var(--brand-navy)] pt-28 pb-16 text-white">
+        <div className="mx-auto w-full max-w-6xl px-6">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--brand-gold)]">
+            Business Networking & Referral Partnerships
           </p>
-          <h1 className="mt-3 font-[family-name:var(--font-display)] text-4xl tracking-tight text-[var(--brand-ink)] md:text-5xl">
+          <h1 className="mt-3 max-w-3xl text-balance text-4xl font-semibold tracking-tight md:text-5xl">
             Join the NETPET partner network
           </h1>
-          <p className="mt-4 max-w-md text-[var(--brand-muted)]">
-            Brokers, lenders, and aggregators use NETPET to receive qualified
-            demand and collaborate with our operations team.
+          <p className="mt-4 max-w-2xl text-white/75">
+            Brokers, lenders, aggregators, and strategic partners use NETPET to
+            collaborate on qualified demand and accountable referral workflows.
           </p>
-          <ul className="mt-8 space-y-3 text-sm text-[var(--brand-muted)]">
-            <li>Structured partner intake with spam protection</li>
-            <li>Clear review and onboarding workflow</li>
-            <li>Designed for multi-country expansion</li>
-          </ul>
         </div>
-        <div className="rounded-2xl border border-[var(--brand-line)] bg-white p-6 shadow-sm md:p-8">
-          <FinancePartnerForm />
+      </section>
+
+      <section className="py-16 pb-20">
+        <div className="mx-auto grid w-full max-w-6xl gap-12 px-6 lg:grid-cols-[0.85fr_1.15fr]">
+          <div>
+            <h2 className="text-2xl font-semibold text-[var(--brand-navy)]">
+              What to expect
+            </h2>
+            <p className="mt-3 max-w-md text-[var(--brand-muted)]">
+              Applications are reviewed by our team. We prioritize fit,
+              capacity, and clarity — not volume claims or guaranteed outcomes.
+            </p>
+            <ul className="mt-8 space-y-3 text-sm text-[var(--brand-muted)]">
+              {benefits.map((item) => (
+                <li key={item} className="flex gap-3">
+                  <span
+                    className="mt-1.5 size-1.5 shrink-0 rounded-full bg-[var(--brand-teal)]"
+                    aria-hidden
+                  />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="rounded-2xl border border-[var(--brand-line)] bg-white p-6 shadow-sm md:p-8">
+            <FinancePartnerForm />
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   );
 }

@@ -1,9 +1,13 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
+import { ChevronDown } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
+import { motionTransition } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 type HeroProps = {
@@ -15,74 +19,161 @@ type HeroProps = {
 };
 
 export function Hero({
-  eyebrow = "Finance partner network",
-  headline = "Connect customers with the right finance partners",
-  subheadline = "NETPET helps brokers and lenders convert qualified leads with a trusted partner network.",
-  primaryCta = "Become a partner",
-  secondaryCta = "Contact us",
+  eyebrow = "Global Business & Technology Solutions",
+  headline = "Connecting Businesses. Creating Opportunities.",
+  subheadline = "NETPET combines innovative technology solutions, strategic business partnerships, and customer acquisition services to help businesses grow in a connected world.",
+  primaryCta = "Explore Our Services",
+  secondaryCta = "Partner With Us",
 }: HeroProps) {
+  const reduceMotion = useReducedMotion();
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [videoReady, setVideoReady] = useState(false);
+  const [useMobileSource, setUseMobileSource] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 768px)");
+    const sync = () => setUseMobileSource(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
+
+  useEffect(() => {
+    if (reduceMotion) return;
+    const video = videoRef.current;
+    if (!video) return;
+
+    const tryPlay = async () => {
+      try {
+        await video.play();
+        setVideoReady(true);
+      } catch {
+        setVideoReady(false);
+      }
+    };
+
+    void tryPlay();
+  }, [reduceMotion, useMobileSource]);
+
+  const showVideo = !reduceMotion;
+
   return (
-    <section className="relative min-h-[100svh] overflow-hidden">
-      <div
-        aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(circle_at_18%_20%,rgba(20,120,110,0.28),transparent_42%),radial-gradient(circle_at_82%_12%,rgba(12,48,56,0.45),transparent_38%),linear-gradient(160deg,#f3f7f5_0%,#e7efec_45%,#d5e4df_100%)]"
-      />
-      <div
-        aria-hidden
-        className="absolute inset-y-0 right-0 w-full bg-[url('data:image/svg+xml,%3Csvg width=%2760%27 height=%2760%27 viewBox=%270 0 60 60%27 xmlns=%27http://www.w3.org/2000/svg%27%3E%3Cg fill=%27none%27 fill-rule=%27evenodd%27%3E%3Cg fill=%27%230c3038%27 fill-opacity=%270.04%27%3E%3Cpath d=%27M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z%27/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-70 md:w-1/2"
+    <section className="relative min-h-[100svh] overflow-hidden bg-[var(--brand-navy)]">
+      {/* Poster always present for LCP / video-blocked fallback */}
+      <Image
+        src="/media/hero-poster.jpg"
+        alt="Business professionals shaking hands in a modern international office"
+        fill
+        priority
+        sizes="100vw"
+        className={cn(
+          "object-cover transition-opacity duration-700",
+          videoReady ? "opacity-0" : "opacity-100",
+        )}
       />
 
-      <div className="relative mx-auto flex min-h-[100svh] w-full max-w-6xl flex-col justify-end px-6 pb-20 pt-28 md:justify-center md:pb-24">
+      {showVideo ? (
+        <video
+          key={useMobileSource ? "mobile" : "desktop"}
+          ref={videoRef}
+          className={cn(
+            "absolute inset-0 h-full w-full object-cover transition-opacity duration-700",
+            videoReady ? "opacity-100" : "opacity-0",
+          )}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/media/hero-poster.jpg"
+          aria-hidden
+          onCanPlay={() => setVideoReady(true)}
+          onError={() => setVideoReady(false)}
+        >
+          <source
+            src={
+              useMobileSource
+                ? "/media/hero-corporate-mobile.mp4"
+                : "/media/hero-corporate.mp4"
+            }
+            type="video/mp4"
+          />
+        </video>
+      ) : null}
+
+      <div aria-hidden className="hero-overlay absolute inset-0" />
+
+      <div className="relative mx-auto flex min-h-[100svh] w-full max-w-6xl flex-col justify-end px-6 pb-24 pt-32 md:justify-center md:pb-28">
         <motion.p
-          initial={{ opacity: 0, y: 12 }}
+          initial={reduceMotion ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="mb-4 text-sm font-medium uppercase tracking-[0.18em] text-[var(--brand-accent)]"
+          transition={motionTransition}
+          className="mb-4 text-xs font-semibold uppercase tracking-[0.22em] text-[var(--brand-gold)] md:text-sm"
         >
           {eyebrow}
         </motion.p>
 
         <motion.h1
-          initial={{ opacity: 0, y: 18 }}
+          initial={reduceMotion ? false : { opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.08 }}
-          className="max-w-3xl font-[family-name:var(--font-display)] text-5xl leading-[1.05] tracking-tight text-[var(--brand-ink)] md:text-7xl"
+          transition={{ ...motionTransition, delay: 0.08 }}
+          className="max-w-4xl text-balance text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl"
         >
           {headline}
         </motion.h1>
 
         <motion.p
-          initial={{ opacity: 0, y: 18 }}
+          initial={reduceMotion ? false : { opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.16 }}
-          className="mt-6 max-w-xl text-lg text-[var(--brand-muted)]"
+          transition={{ ...motionTransition, delay: 0.16 }}
+          className="mt-6 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg"
         >
           {subheadline}
         </motion.p>
 
         <motion.div
-          initial={{ opacity: 0, y: 18 }}
+          initial={reduceMotion ? false : { opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.24 }}
+          transition={{ ...motionTransition, delay: 0.24 }}
           className="mt-10 flex flex-wrap gap-3"
         >
           <Link
-            href="/finance-partners"
-            className={cn(buttonVariants({ size: "lg" }), "rounded-md px-6")}
+            href="#services"
+            className={cn(
+              buttonVariants({ size: "lg" }),
+              "rounded-md bg-[var(--brand-blue)] px-6 text-white hover:bg-[color-mix(in_srgb,var(--brand-blue)_88%,black)]",
+            )}
           >
             {primaryCta}
           </Link>
           <Link
-            href="/contact"
+            href="/finance-partners"
             className={cn(
               buttonVariants({ variant: "outline", size: "lg" }),
-              "rounded-md border-[var(--brand-ink)]/20 bg-white/50 px-6 backdrop-blur",
+              "rounded-md border-white/35 bg-white/10 px-6 text-white backdrop-blur-sm hover:bg-white/18 hover:text-white",
             )}
           >
             {secondaryCta}
           </Link>
         </motion.div>
       </div>
+
+      <a
+        href="#services"
+        className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1 text-white/70 transition hover:text-white"
+        aria-label="Scroll to services"
+      >
+        <span className="text-[10px] font-medium uppercase tracking-[0.2em]">
+          Scroll
+        </span>
+        <ChevronDown
+          className={cn(
+            "size-5",
+            !reduceMotion && "animate-bounce",
+          )}
+          aria-hidden
+        />
+      </a>
     </section>
   );
 }
