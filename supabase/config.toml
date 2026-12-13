@@ -1,0 +1,9 @@
+# Minimal Supabase CLI project config for migrations.
+# Link with: npx supabase link --project-ref YOUR_PROJECT_REF
+
+[project]
+id = "netpet"
+
+[db]
+port = 54322
+major_version = 15
