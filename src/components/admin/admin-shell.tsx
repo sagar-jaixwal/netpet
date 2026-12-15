@@ -35,7 +35,7 @@ export function AdminShell({
             href="/admin"
             className="px-2 font-[family-name:var(--font-display)] text-xl text-[var(--brand-ink)]"
           >
-            NETPET Admin
+            COPLOK Admin
           </Link>
           <p className="mt-2 px-2 text-xs text-[var(--brand-muted)]">
             {auth.email}

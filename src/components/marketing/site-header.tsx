@@ -66,7 +66,7 @@ export function SiteHeader() {
             overHero ? "text-white" : "text-[var(--brand-navy)]",
           )}
         >
-          NETPET
+          COPLOK
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">

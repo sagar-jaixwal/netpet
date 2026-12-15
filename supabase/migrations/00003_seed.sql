@@ -35,9 +35,9 @@ values
     'home-hero',
     'Home Hero',
     '{
-      "eyebrow": "Global Business & Technology Solutions",
-      "headline": "Connecting Businesses. Creating Opportunities.",
-      "subheadline": "NETPET combines innovative technology solutions, strategic business partnerships, and customer acquisition services to help businesses grow in a connected world.",
+      "eyebrow": "COPLOK — Your Growth, Our Connection.",
+      "headline": "Quality Leads. Real Connections. Consistent Growth.",
+      "subheadline": "COPLOK helps businesses grow through tailored lead generation, multi-channel marketing, dedicated calling, and smart qualification — so you connect with prospects ready to convert.",
       "primaryCta": "Explore Our Services",
       "secondaryCta": "Partner With Us"
     }'::jsonb,
@@ -49,9 +49,11 @@ values
     'Home Services',
     '{
       "items": [
-        {"title": "Lead orchestration", "description": "Capture, qualify, and route customer demand to the right partner with clear accountability."},
-        {"title": "Partner network", "description": "Onboard brokers, lenders, and business partners with structured, compliance-ready workflows."},
-        {"title": "Dedicated support", "description": "Work with our team to keep every enquiry moving from first contact through to resolution."}
+        {"title": "Tailored Lead Generation", "description": "We generate leads based on your specific business requirements, target audience, and ideal customer profile — whether you need high volume or highly targeted prospects.", "icon": "target"},
+        {"title": "Multi-Channel Marketing", "description": "We use digital marketing, online campaigns, targeted outreach, and other acquisition channels to connect your business with potential customers.", "icon": "megaphone"},
+        {"title": "Dedicated Calling Team", "description": "Our experienced calling team personally connects with potential customers, understands their needs, gathers relevant information, and gives every enquiry the right attention.", "icon": "support"},
+        {"title": "Smart Lead Qualification", "description": "Every prospect is assessed against your requirements — needs, interest, suitability, and conversion potential — before being passed on to your business.", "icon": "qualify"},
+        {"title": "Conversion-Focused Approach", "description": "We go beyond contact details. We connect you with genuine prospects who have strong potential to become customers, helping you improve conversions and grow consistently.", "icon": "convert"}
       ]
     }'::jsonb,
     'published',

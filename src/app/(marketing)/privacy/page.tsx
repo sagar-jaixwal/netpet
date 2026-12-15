@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How NETPET collects, uses, and protects information submitted through our website and partner forms.",
+    "How COPLOK collects, uses, and protects information submitted through our website and partner forms.",
 };
 
 export default function PrivacyPage() {
@@ -27,9 +27,9 @@ export default function PrivacyPage() {
               Who we are
             </h2>
             <p className="mt-3">
-              NETPET operates this website to provide information about our
-              technology, partnership, and customer acquisition services, and to
-              receive enquiries and partner applications.
+              COPLOK operates this website to provide information about our
+              lead generation, marketing, calling, and qualification services,
+              and to receive enquiries and partner applications.
             </p>
           </section>
 
@@ -63,7 +63,7 @@ export default function PrivacyPage() {
             <p className="mt-3">
               We may share information with service providers who help us host,
               secure, or communicate (for example email delivery), solely to
-              operate NETPET. Where required by law, we may disclose information
+              operate COPLOK. Where required by law, we may disclose information
               to authorities.
             </p>
           </section>

@@ -5,14 +5,14 @@ import { FinancePartnerForm } from "@/components/forms/finance-partner-form";
 export const metadata: Metadata = {
   title: "Partners",
   description:
-    "Apply to join NETPET Business Networking & Referral Partnerships as a broker, lender, aggregator, or strategic partner.",
+    "Apply to partner with COPLOK for tailored lead generation, multi-channel marketing, and qualified prospect delivery.",
 };
 
 const benefits = [
-  "Structured partner intake with spam protection",
-  "Clear review and onboarding workflow",
-  "Designed for multi-country expansion",
-  "Aligned for lead routing and referral collaboration",
+  "Lead strategies tailored to your ideal customer profile",
+  "Multi-channel marketing and dedicated calling support",
+  "Smart qualification before prospects reach your team",
+  "Conversion-focused collaboration for consistent growth",
 ];
 
 export default function FinancePartnersPage() {
@@ -21,14 +21,15 @@ export default function FinancePartnersPage() {
       <section className="border-b border-[var(--brand-line)] bg-[var(--brand-navy)] pt-28 pb-16 text-white">
         <div className="mx-auto w-full max-w-6xl px-6">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--brand-gold)]">
-            Business Networking & Referral Partnerships
+            Your Growth, Our Connection.
           </p>
           <h1 className="mt-3 max-w-3xl text-balance text-4xl font-semibold tracking-tight md:text-5xl">
-            Join the NETPET partner network
+            Partner with COPLOK
           </h1>
           <p className="mt-4 max-w-2xl text-white/75">
-            Brokers, lenders, aggregators, and strategic partners use NETPET to
-            collaborate on qualified demand and accountable referral workflows.
+            Join businesses that use COPLOK for tailored lead generation,
+            multi-channel campaigns, dedicated calling, and qualified prospects
+            with real conversion potential.
           </p>
         </div>
       </section>

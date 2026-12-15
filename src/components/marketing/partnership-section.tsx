@@ -4,11 +4,11 @@ import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowRight,
-  Building2,
-  Globe2,
-  Handshake,
-  LineChart,
+  Headphones,
   Megaphone,
+  Target,
+  TrendingUp,
+  UserCheck,
   Users,
 } from "lucide-react";
 
@@ -18,49 +18,49 @@ import { cn } from "@/lib/utils";
 
 const capabilities = [
   {
-    icon: Handshake,
-    title: "Strategic business partnerships",
+    icon: Target,
+    title: "Tailored lead generation",
     description:
-      "Identify complementary partners and structure referral relationships that create mutual value.",
-  },
-  {
-    icon: Users,
-    title: "Customer acquisition",
-    description:
-      "Connect businesses with qualified demand through structured enquiry and intake workflows.",
-  },
-  {
-    icon: LineChart,
-    title: "Lead generation",
-    description:
-      "Capture, qualify, and route opportunities so the right partner can respond with clarity.",
+      "Strategies built around your business requirements, audience, and ideal customer profile.",
   },
   {
     icon: Megaphone,
-    title: "Digital marketing",
+    title: "Multi-channel marketing",
     description:
-      "Support growth with focused digital marketing aligned to partnership and acquisition goals.",
+      "Digital campaigns, targeted outreach, and acquisition channels that reach the right prospects.",
   },
   {
-    icon: Globe2,
-    title: "Referral partnerships",
+    icon: Headphones,
+    title: "Dedicated calling team",
     description:
-      "Build accountable Business Networking & Referral Partnerships across markets and industries.",
+      "Experienced callers who engage prospects, understand needs, and give every enquiry proper attention.",
   },
   {
-    icon: Building2,
-    title: "Technology solutions",
+    icon: UserCheck,
+    title: "Smart lead qualification",
     description:
-      "Use practical technology to keep partner onboarding, enquiries, and operations moving.",
+      "Prospects assessed for interest, suitability, and conversion potential before they reach you.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Conversion-focused delivery",
+    description:
+      "Genuine opportunities with strong potential to become customers — not just contact details.",
+  },
+  {
+    icon: Users,
+    title: "Partner collaboration",
+    description:
+      "Work with COPLOK to align lead flow, qualification criteria, and growth goals over time.",
   },
 ];
 
 const flow = [
-  "Business",
-  "NETPET",
-  "Customer Acquisition",
-  "Business Partner",
-  "Growth Opportunity",
+  "Your Business",
+  "COPLOK",
+  "Lead Generation",
+  "Qualified Prospects",
+  "Growth",
 ];
 
 export function PartnershipSection() {
@@ -76,16 +76,15 @@ export function PartnershipSection() {
       <div className="relative mx-auto w-full max-w-6xl px-6">
         <Reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--brand-teal)]">
-            Business Networking & Referral Partnerships
+            Your Growth, Our Connection.
           </p>
           <h2 className="mt-3 max-w-3xl text-balance text-3xl font-semibold tracking-tight text-[var(--brand-navy)] md:text-5xl">
-            Building Connections That Drive Business Growth
+            Connecting you with prospects who are ready to engage
           </h2>
           <p className="mt-4 max-w-2xl text-[var(--brand-muted)]">
-            NETPET helps organizations expand through technology, partnerships,
-            and customer acquisition — without overpromising outcomes. We focus
-            on clear process, accountable introductions, and long-term
-            collaboration.
+            COPLOK combines tailored lead generation, multi-channel marketing,
+            and a dedicated calling team so your business receives qualified
+            opportunities with real conversion potential.
           </p>
         </Reveal>
 

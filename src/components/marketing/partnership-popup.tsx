@@ -5,29 +5,29 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { Handshake, Network, Target, Megaphone, X } from "lucide-react";
+import { Headphones, Target, Megaphone, UserCheck, X } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
-const SESSION_KEY = "netpet-partnership-popup-dismissed";
+const SESSION_KEY = "coplok-partnership-popup-dismissed";
 
 const capabilities = [
   {
-    icon: Handshake,
-    label: "Strategic Business Partnerships",
-  },
-  {
     icon: Target,
-    label: "Customer Acquisition & Lead Generation",
+    label: "Tailored Lead Generation",
   },
   {
     icon: Megaphone,
-    label: "Digital Marketing Solutions",
+    label: "Multi-Channel Marketing",
   },
   {
-    icon: Network,
-    label: "Global Business Networking",
+    icon: Headphones,
+    label: "Dedicated Calling Team",
+  },
+  {
+    icon: UserCheck,
+    label: "Smart Lead Qualification",
   },
 ];
 
@@ -132,7 +132,7 @@ export function PartnershipPopup() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#102A43]/85 via-[#102A43]/30 to-transparent" />
               <p className="absolute bottom-5 left-5 right-5 text-sm font-medium text-white/90">
-                Business Networking & Referral Partnerships
+                Your Growth, Our Connection.
               </p>
             </div>
 
@@ -151,22 +151,22 @@ export function PartnershipPopup() {
               </button>
 
               <p className="pr-10 text-xs font-semibold uppercase tracking-[0.18em] text-[#0F766E]">
-                Connect. Collaborate. Grow.
+                COPLOK
               </p>
               <h2
                 id={titleId}
                 className="mt-2 text-2xl font-semibold tracking-tight text-[#102A43] sm:text-3xl"
               >
-                Let&apos;s Build Something Great Together.
+                Ready for better leads and stronger connections?
               </h2>
               <p
                 id={descriptionId}
                 className="mt-3 text-sm leading-relaxed text-[#5B657A] sm:text-[0.95rem]"
               >
-                Looking to expand your business, generate quality leads, or
-                build strategic partnerships? NETPET helps businesses create
-                meaningful connections through technology, lead generation,
-                digital marketing, and referral partnerships.
+                Looking to grow with quality leads and conversion-ready
+                prospects? COPLOK delivers tailored lead generation,
+                multi-channel marketing, dedicated calling, and smart
+                qualification — so every connection counts.
               </p>
 
               <ul className="mt-5 grid gap-2.5 sm:grid-cols-2">
@@ -218,7 +218,7 @@ export function PartnershipPopup() {
               </button>
 
               <p className="mt-4 text-xs text-[#5B657A]">
-                Building meaningful business relationships across markets.
+                Your Growth, Our Connection.
               </p>
             </div>
           </motion.div>

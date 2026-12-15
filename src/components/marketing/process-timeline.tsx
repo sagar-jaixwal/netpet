@@ -6,22 +6,22 @@ const steps = [
   {
     title: "Share your goals",
     description:
-      "Tell us about your market, services, and the partnerships or customer demand you want to develop.",
+      "Tell us about your market, ideal customer profile, and whether you need high-volume or highly targeted leads.",
   },
   {
-    title: "Structured review",
+    title: "Build the strategy",
     description:
-      "Our team reviews fit, capacity, and collaboration model so introductions remain purposeful.",
+      "We design a tailored lead generation and multi-channel marketing plan aligned to your requirements.",
   },
   {
-    title: "Onboarding & alignment",
+    title: "Engage & qualify",
     description:
-      "Agree workflows for enquiries, referrals, and communication before live collaboration begins.",
+      "Our calling team connects with prospects, gathers key information, and qualifies interest and suitability.",
   },
   {
-    title: "Operate & grow",
+    title: "Deliver & grow",
     description:
-      "Work together on lead routing, partner coordination, and continuous improvement over time.",
+      "You receive conversion-ready prospects while we refine targeting and performance together over time.",
   },
 ];
 
@@ -31,14 +31,14 @@ export function ProcessTimeline() {
       <div className="mx-auto w-full max-w-6xl px-6">
         <Reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--brand-gold)]">
-            Partnership process
+            How we work
           </p>
           <h2 className="mt-3 max-w-2xl text-balance text-3xl font-semibold tracking-tight md:text-5xl">
-            A clear path from introduction to collaboration
+            A clear path from goals to qualified leads
           </h2>
           <p className="mt-4 max-w-xl text-white/75">
-            Transparent steps help partners understand how NETPET works — from
-            first conversation through ongoing operations.
+            Transparent steps help you understand how COPLOK works — from first
+            conversation through ongoing lead delivery and growth.
           </p>
         </Reveal>
 

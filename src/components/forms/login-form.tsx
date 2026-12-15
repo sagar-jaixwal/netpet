@@ -23,7 +23,7 @@ export function LoginForm() {
         href="/"
         className="font-[family-name:var(--font-display)] text-2xl text-[var(--brand-ink)]"
       >
-        NETPET
+        COPLOK
       </Link>
       <h1 className="mt-6 font-[family-name:var(--font-display)] text-3xl text-[var(--brand-ink)]">
         Admin sign in

@@ -13,7 +13,7 @@ export function getClientIp(request: NextRequest | Request) {
 }
 
 export function hashIp(ip: string) {
-  const salt = process.env.SUPABASE_SERVICE_ROLE_KEY?.slice(0, 16) ?? "netpet";
+  const salt = process.env.SUPABASE_SERVICE_ROLE_KEY?.slice(0, 16) ?? "coplok";
   return createHash("sha256").update(`${salt}:${ip}`).digest("hex");
 }
 

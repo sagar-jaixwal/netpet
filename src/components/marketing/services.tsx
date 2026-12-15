@@ -3,11 +3,11 @@
 import { motion, useReducedMotion } from "framer-motion";
 import {
   Headphones,
-  Network,
-  Route,
-  ShieldCheck,
+  Megaphone,
+  Target,
+  UserCheck,
+  TrendingUp,
   Sparkles,
-  Workflow,
 } from "lucide-react";
 
 import { Reveal } from "@/components/marketing/reveal";
@@ -19,37 +19,50 @@ type ServiceItem = {
 };
 
 const iconMap = {
-  route: Route,
-  network: Network,
+  target: Target,
+  megaphone: Megaphone,
   support: Headphones,
-  workflow: Workflow,
+  qualify: UserCheck,
+  convert: TrendingUp,
   sparkles: Sparkles,
-  shield: ShieldCheck,
 };
 
 const defaults: ServiceItem[] = [
   {
-    title: "Lead orchestration",
+    title: "Tailored Lead Generation",
     description:
-      "Capture, qualify, and route customer demand to the right partner with clear accountability.",
-    icon: "route",
+      "We generate leads based on your specific business requirements, target audience, and ideal customer profile — whether you need high volume or highly targeted prospects.",
+    icon: "target",
   },
   {
-    title: "Partner network",
+    title: "Multi-Channel Marketing",
     description:
-      "Onboard brokers, lenders, and business partners with structured, compliance-ready workflows.",
-    icon: "network",
+      "We use digital marketing, online campaigns, targeted outreach, and other acquisition channels to connect your business with potential customers.",
+    icon: "megaphone",
   },
   {
-    title: "Dedicated support",
+    title: "Dedicated Calling Team",
     description:
-      "Work with our team to keep every enquiry moving from first contact through to resolution.",
+      "Our experienced calling team personally connects with potential customers, understands their needs, gathers relevant information, and gives every enquiry the right attention.",
     icon: "support",
+  },
+  {
+    title: "Smart Lead Qualification",
+    description:
+      "Every prospect is assessed against your requirements — needs, interest, suitability, and conversion potential — before being passed on to your business.",
+    icon: "qualify",
+  },
+  {
+    title: "Conversion-Focused Approach",
+    description:
+      "We go beyond contact details. We connect you with genuine prospects who have strong potential to become customers, helping you improve conversions and grow consistently.",
+    icon: "convert",
   },
 ];
 
 export function Services({ items = defaults }: { items?: ServiceItem[] }) {
   const reduceMotion = useReducedMotion();
+  const list = items.length ? items : defaults;
 
   return (
     <section
@@ -62,19 +75,30 @@ export function Services({ items = defaults }: { items?: ServiceItem[] }) {
             What we deliver
           </p>
           <h2 className="mt-3 max-w-2xl text-balance text-3xl font-semibold tracking-tight text-[var(--brand-navy)] md:text-5xl">
-            Technology, partnerships, and acquisition — working together
+            Lead generation built around your growth goals
           </h2>
           <p className="mt-4 max-w-xl text-[var(--brand-muted)]">
-            One place for public acquisition, partner intake, and lead
-            operations that keep your network moving with clarity and care.
+            From tailored acquisition and multi-channel campaigns to calling,
+            qualification, and conversion-ready prospects — COPLOK connects your
+            business with the right opportunities.
           </p>
         </Reveal>
 
-        <div className="mt-14 grid gap-5 md:grid-cols-3">
-          {items.map((item, index) => {
+        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {list.map((item, index) => {
+            const fallbackIcons = [
+              "target",
+              "megaphone",
+              "support",
+              "qualify",
+              "convert",
+            ] as const;
             const Icon =
-              iconMap[item.icon ?? (["route", "network", "support"][index] as keyof typeof iconMap)] ??
-              Sparkles;
+              iconMap[
+                item.icon ??
+                  (fallbackIcons[index] as keyof typeof iconMap) ??
+                  "sparkles"
+              ] ?? Sparkles;
 
             return (
               <motion.article

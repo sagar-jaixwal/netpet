@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "Terms governing use of the NETPET website and related enquiry and partnership forms.",
+    "Terms governing use of the COPLOK website and related enquiry and partnership forms.",
 };
 
 export default function TermsPage() {
@@ -37,7 +37,7 @@ export default function TermsPage() {
               Website purpose
             </h2>
             <p className="mt-3">
-              Content on this site describes NETPET services and enables
+              Content on this site describes COPLOK services and enables
               enquiries and partnership applications. Information is provided
               for general business communication and may change without notice.
             </p>
@@ -48,7 +48,7 @@ export default function TermsPage() {
               No guaranteed outcomes
             </h2>
             <p className="mt-3">
-              NETPET does not guarantee leads, conversions, revenue, funding, or
+              COPLOK does not guarantee leads, conversions, revenue, funding, or
               any specific commercial result. Partnership and service
               engagements are subject to separate agreements where applicable.
             </p>
@@ -70,7 +70,7 @@ export default function TermsPage() {
               Intellectual property
             </h2>
             <p className="mt-3">
-              Site design, branding, and content are owned by NETPET or its
+              Site design, branding, and content are owned by COPLOK or its
               licensors. You may not copy or reuse materials without permission,
               except as allowed by law.
             </p>
@@ -81,7 +81,7 @@ export default function TermsPage() {
               Limitation of liability
             </h2>
             <p className="mt-3">
-              To the fullest extent permitted by law, NETPET is not liable for
+              To the fullest extent permitted by law, COPLOK is not liable for
               indirect or consequential losses arising from use of this website.
               Nothing in these terms excludes liability that cannot be excluded
               by law.

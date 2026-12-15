@@ -19,9 +19,10 @@ type HeroProps = {
 };
 
 export function Hero({
-  eyebrow = "Global Business & Technology Solutions",
-  headline = "Connecting Businesses. Creating Opportunities.",
-  subheadline = "NETPET combines innovative technology solutions, strategic business partnerships, and customer acquisition services to help businesses grow in a connected world.",
+  eyebrow = "COPLOK — Your Growth, Our Connection.",
+  headline = "Quality Leads. Real Connections. Consistent Growth.",
+  subheadline =
+    "COPLOK helps businesses grow through tailored lead generation, multi-channel marketing, dedicated calling, and smart qualification — so you connect with prospects ready to convert.",
   primaryCta = "Explore Our Services",
   secondaryCta = "Partner With Us",
 }: HeroProps) {

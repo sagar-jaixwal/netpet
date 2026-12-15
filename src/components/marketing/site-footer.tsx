@@ -17,14 +17,14 @@ export function SiteFooter() {
     <footer className="border-t border-[var(--brand-line)] bg-[var(--brand-navy)] text-white">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-6 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <p className="text-2xl font-semibold tracking-tight">NETPET</p>
+          <p className="text-2xl font-semibold tracking-tight">COPLOK</p>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/70">
-            Global business and technology solutions spanning strategic
-            partnerships, customer acquisition, lead generation, and digital
-            collaboration.
+            Tailored lead generation, multi-channel marketing, dedicated
+            calling, and smart qualification — connecting your business with
+            conversion-ready prospects.
           </p>
           <p className="mt-5 text-xs uppercase tracking-[0.16em] text-[var(--brand-gold)]">
-            Business Networking & Referral Partnerships
+            Your Growth, Our Connection.
           </p>
         </div>
 
@@ -63,15 +63,15 @@ export function SiteFooter() {
             <Link href="/contact" className="text-white underline-offset-4 hover:underline">
               contact form
             </Link>
-            . Partner applications are reviewed by the NETPET team.
+            . Partner applications are reviewed by the COPLOK team.
           </p>
         </div>
       </div>
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-2 px-6 py-5 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} NETPET. All rights reserved.</p>
-          <p>Technology · Partnerships · Customer Acquisition</p>
+          <p>© {new Date().getFullYear()} COPLOK. All rights reserved.</p>
+          <p>Lead Generation · Marketing · Qualification</p>
         </div>
       </div>
     </footer>

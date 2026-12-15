@@ -27,7 +27,7 @@ export async function sendNotificationEmail(options: {
   }
 
   const from =
-    process.env.RESEND_FROM_EMAIL || "NETPET <onboarding@resend.dev>";
+    process.env.RESEND_FROM_EMAIL || "COPLOK <onboarding@resend.dev>";
 
   const result = await resend.emails.send({
     from,

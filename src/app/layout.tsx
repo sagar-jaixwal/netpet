@@ -17,18 +17,18 @@ const fontVars = `${manrope.variable}`;
 
 export const metadata: Metadata = {
   title: {
-    default: "NETPET — Global Business & Technology Solutions",
-    template: "%s · NETPET",
+    default: "COPLOK — Your Growth, Our Connection.",
+    template: "%s · COPLOK",
   },
   description:
-    "NETPET combines innovative technology solutions, strategic business partnerships, and customer acquisition services to help businesses grow in a connected world.",
+    "COPLOK delivers tailored lead generation, multi-channel marketing, dedicated calling, and smart lead qualification to help your business grow with conversion-ready prospects.",
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   ),
   openGraph: {
-    title: "NETPET — Global Business & Technology Solutions",
+    title: "COPLOK — Your Growth, Our Connection.",
     description:
-      "Connecting businesses through technology, partnerships, and customer acquisition.",
+      "Quality leads, multi-channel marketing, and conversion-focused connections for growing businesses.",
     images: [{ url: "/media/hero-poster.jpg", width: 1280, height: 720 }],
   },
 };

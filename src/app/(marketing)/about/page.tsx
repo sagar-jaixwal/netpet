@@ -7,21 +7,21 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn how NETPET connects businesses through technology solutions, strategic partnerships, and customer acquisition services.",
+    "Learn how COPLOK helps businesses grow through tailored lead generation, multi-channel marketing, dedicated calling, and smart lead qualification.",
 };
 
 const pillars = [
   {
-    title: "Technology solutions",
-    body: "Practical systems for enquiry intake, partner workflows, and operational clarity.",
+    title: "Tailored acquisition",
+    body: "Lead strategies shaped around your ideal customer profile, target audience, and business goals.",
   },
   {
-    title: "Strategic partnerships",
-    body: "Business Networking & Referral Partnerships designed for mutual, accountable growth.",
+    title: "Human connection",
+    body: "A dedicated calling team that engages prospects personally and gathers the information that matters.",
   },
   {
-    title: "Customer acquisition",
-    body: "Structured lead handling that helps demand reach the right partner at the right time.",
+    title: "Quality over volume",
+    body: "Smart qualification so you receive genuine prospects with strong potential to convert.",
   },
 ];
 
@@ -31,15 +31,15 @@ export default function AboutPage() {
       <section className="border-b border-[var(--brand-line)] bg-[var(--brand-navy)] pt-28 pb-20 text-white">
         <div className="mx-auto w-full max-w-3xl px-6">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--brand-gold)]">
-            About NETPET
+            About COPLOK
           </p>
           <h1 className="mt-3 text-balance text-4xl font-semibold tracking-tight md:text-5xl">
-            A partner-focused platform for modern business growth
+            Your growth, our connection
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-white/75">
-            NETPET helps organizations connect demand with trusted partners
-            through technology, structured processes, and collaborative
-            commercial relationships.
+            COPLOK helps businesses grow by generating quality leads,
+            connecting with prospects across multiple channels, and delivering
+            conversion-ready opportunities — not just contact lists.
           </p>
         </div>
       </section>
@@ -47,17 +47,19 @@ export default function AboutPage() {
       <section className="py-20">
         <div className="mx-auto w-full max-w-3xl space-y-5 px-6 text-lg leading-relaxed text-[var(--brand-muted)]">
           <p>
-            We focus on the operational layer between customer interest and
-            partner delivery: capturing enquiries, qualifying opportunities, and
-            placing them with partners who can respond responsibly.
+            We build lead generation strategies around your specific
+            requirements — whether you need high-volume enquiries or highly
+            targeted prospects. Multi-channel marketing and a dedicated calling
+            team work together to reach the right audience and understand their
+            needs.
           </p>
           <p>
-            From first contact through partner onboarding, NETPET keeps the
-            process clear and accountable — ready to scale across markets
-            without inventing guarantees around leads, conversions, or revenue.
+            Every prospect is assessed for interest, suitability, and conversion
+            potential before it reaches your business. Our focus is connecting
+            you with genuine opportunities that help you grow consistently.
           </p>
           <p>
-            Leadership and day-to-day operations are managed by the NETPET team.
+            Leadership and day-to-day operations are managed by the COPLOK team.
             For introductions, partnership discussions, or support, please use
             our contact channels so the right colleague can respond.
           </p>

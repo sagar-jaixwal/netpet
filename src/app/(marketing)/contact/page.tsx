@@ -6,7 +6,7 @@ import { ContactForm } from "@/components/forms/contact-form";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact the NETPET team about partnerships, lead operations, technology solutions, or support.",
+    "Contact the COPLOK team about lead generation, multi-channel marketing, partnership opportunities, or support.",
 };
 
 export default function ContactPage() {
@@ -18,11 +18,11 @@ export default function ContactPage() {
             Contact
           </p>
           <h1 className="mt-3 text-balance text-4xl font-semibold tracking-tight text-[var(--brand-navy)] md:text-5xl">
-            Talk to the NETPET team
+            Talk to the COPLOK team
           </h1>
           <p className="mt-4 max-w-md text-[var(--brand-muted)]">
-            Questions about partner onboarding, lead routing, digital
-            collaboration, or admin access? Send a message and we will get back
+            Questions about lead generation, calling campaigns, qualification
+            criteria, or partner onboarding? Send a message and we will get back
             to you.
           </p>
 
@@ -47,7 +47,7 @@ export default function ContactPage() {
                 General enquiries
               </dt>
               <dd className="mt-1 text-[var(--brand-muted)]">
-                Use the contact form. Messages are handled by the NETPET
+                Use the contact form. Messages are handled by the COPLOK
                 operations team — we do not publish unverified phone numbers or
                 addresses on this page.
               </dd>
