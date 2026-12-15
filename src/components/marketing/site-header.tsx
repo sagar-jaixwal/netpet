@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 
+import { BrandLogo } from "@/components/marketing/brand-logo";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -58,16 +59,8 @@ export function SiteHeader() {
           : "bg-transparent",
       )}
     >
-      <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
-        <Link
-          href="/"
-          className={cn(
-            "text-2xl font-semibold tracking-tight transition-colors",
-            overHero ? "text-white" : "text-[var(--brand-navy)]",
-          )}
-        >
-          COPLOK
-        </Link>
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-3 sm:py-4">
+        <BrandLogo onDark={overHero} size="md" priority />
 
         <nav className="hidden items-center gap-8 md:flex">
           {links.map((link) => (

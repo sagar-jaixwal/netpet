@@ -31,25 +31,25 @@ const defaults: ServiceItem[] = [
   {
     title: "Tailored Lead Generation",
     description:
-      "We generate leads based on your specific business requirements, target audience, and ideal customer profile — whether you need high volume or highly targeted prospects.",
+      "We generate leads based on your specific business requirements, target audience, and ideal customer profile. Whether you need a high volume of enquiries or highly targeted prospects, we build a strategy around your goals.",
     icon: "target",
   },
   {
     title: "Multi-Channel Marketing",
     description:
-      "We use digital marketing, online campaigns, targeted outreach, and other acquisition channels to connect your business with potential customers.",
+      "We use multiple acquisition channels, including digital marketing, online campaigns, targeted outreach, and other lead generation strategies to connect your business with potential customers.",
     icon: "megaphone",
   },
   {
     title: "Dedicated Calling Team",
     description:
-      "Our experienced calling team personally connects with potential customers, understands their needs, gathers relevant information, and gives every enquiry the right attention.",
+      "Our experienced calling team personally connects with potential customers, understands their needs, gathers relevant information, and ensures every enquiry receives the right attention.",
     icon: "support",
   },
   {
     title: "Smart Lead Qualification",
     description:
-      "Every prospect is assessed against your requirements — needs, interest, suitability, and conversion potential — before being passed on to your business.",
+      "We don’t just generate leads; we focus on quality. Every prospect is assessed against your requirements — needs, interest, suitability, and conversion potential — before being passed on to your business.",
     icon: "qualify",
   },
   {

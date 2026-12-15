@@ -31,6 +31,10 @@ export const metadata: Metadata = {
       "Quality leads, multi-channel marketing, and conversion-focused connections for growing businesses.",
     images: [{ url: "/media/hero-poster.jpg", width: 1280, height: 720 }],
   },
+  icons: {
+    icon: [{ url: "/brand/mainlogo.jpeg" }],
+    apple: [{ url: "/brand/mainlogo.jpeg" }],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

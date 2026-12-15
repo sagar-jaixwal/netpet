@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+import { BrandLogo } from "@/components/marketing/brand-logo";
+
 const companyLinks = [
   { href: "/about", label: "About" },
   { href: "/finance-partners", label: "Partners" },
@@ -17,8 +19,8 @@ export function SiteFooter() {
     <footer className="border-t border-[var(--brand-line)] bg-[var(--brand-navy)] text-white">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-6 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <p className="text-2xl font-semibold tracking-tight">COPLOK</p>
-          <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/70">
+          <BrandLogo onDark size="lg" className="bg-white" />
+          <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
             Tailored lead generation, multi-channel marketing, dedicated
             calling, and smart qualification — connecting your business with
             conversion-ready prospects.

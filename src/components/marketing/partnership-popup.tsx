@@ -7,6 +7,7 @@ import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Headphones, Target, Megaphone, UserCheck, X } from "lucide-react";
 
+import { BrandLogo } from "@/components/marketing/brand-logo";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -150,9 +151,12 @@ export function PartnershipPopup() {
                 <X className="size-4" />
               </button>
 
-              <p className="pr-10 text-xs font-semibold uppercase tracking-[0.18em] text-[#0F766E]">
-                COPLOK
-              </p>
+              <div className="pr-10">
+                <BrandLogo href={null} size="sm" />
+                <p className="mt-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0F766E]">
+                  Your Growth, Our Connection.
+                </p>
+              </div>
               <h2
                 id={titleId}
                 className="mt-2 text-2xl font-semibold tracking-tight text-[#102A43] sm:text-3xl"

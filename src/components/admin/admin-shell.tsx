@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 
 import { logoutAction } from "@/app/actions/auth";
+import { BrandLogo } from "@/components/marketing/brand-logo";
 import { Button } from "@/components/ui/button";
 import type { AuthContext } from "@/lib/auth";
 
@@ -31,12 +32,12 @@ export function AdminShell({
     <div className="min-h-screen bg-[var(--brand-wash)]">
       <div className="mx-auto grid min-h-screen w-full max-w-7xl md:grid-cols-[240px_1fr]">
         <aside className="border-r border-[var(--brand-line)] bg-white px-4 py-6">
-          <Link
-            href="/admin"
-            className="px-2 font-[family-name:var(--font-display)] text-xl text-[var(--brand-ink)]"
-          >
-            COPLOK Admin
-          </Link>
+          <div className="px-2">
+            <BrandLogo href="/admin" size="sm" />
+            <p className="mt-1 text-xs font-medium text-[var(--brand-muted)]">
+              Admin
+            </p>
+          </div>
           <p className="mt-2 px-2 text-xs text-[var(--brand-muted)]">
             {auth.email}
             {auth.roleName ? ` · ${auth.roleName}` : ""}

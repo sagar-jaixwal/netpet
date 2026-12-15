@@ -1,10 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { useActionState } from "react";
 import { useSearchParams } from "next/navigation";
 
 import { loginAction, type AuthActionState } from "@/app/actions/auth";
+import { BrandLogo } from "@/components/marketing/brand-logo";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -19,12 +19,7 @@ export function LoginForm() {
 
   return (
     <div className="w-full max-w-md rounded-2xl border border-[var(--brand-line)] bg-white p-8 shadow-sm">
-      <Link
-        href="/"
-        className="font-[family-name:var(--font-display)] text-2xl text-[var(--brand-ink)]"
-      >
-        COPLOK
-      </Link>
+      <BrandLogo size="md" />
       <h1 className="mt-6 font-[family-name:var(--font-display)] text-3xl text-[var(--brand-ink)]">
         Admin sign in
       </h1>
